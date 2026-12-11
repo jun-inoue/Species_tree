@@ -8,9 +8,7 @@ The species tree used in [ORTHOSCOPE](https://github.com/jun-inoue/orthoscope), 
     <tr>
       <td><img src="images/SpeciesTree.jpg" width="400" alt=""/></td>
       <td><table width="200" border="0">
-          <tr>
-            <td><a href="https://github.com/jun-inoue/Species_tree/tree/master/images/SpeciesTree_Plants.pdf">Plants</a></td>
-          </tr>
+
           <tr>
             <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/jun-inoue/Species_tree/tree/master/images/SpeciesTree_eudicots.pdf">Eudicots</a></td>
           </tr>    <tr>
